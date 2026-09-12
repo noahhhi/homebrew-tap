@@ -1,6 +1,6 @@
 cask "horndis" do
-  version "0.3.9"
-  sha256 "a3af9c9a96334367f4e82a839a56cdff7d74b2ad8002d9ef7d595d25636367bd"
+  version "0.3.10"
+  sha256 "16afa248f41a1146f009633fbaac59bbd3df0888380971bfe60886da928b666d"
 
   url "https://github.com/noahhhi/HoRNDIS-Userspace/releases/download/v#{version}/HoRNDIS-Userspace-v#{version}-macos-universal.pkg"
   name "HoRNDIS Userspace"
