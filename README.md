@@ -29,3 +29,14 @@ cask "horndis"
 ## Documentation
 
 `brew help`, `man brew` or check [Homebrew's documentation](https://docs.brew.sh).
+
+## Checking a Cask update
+
+GitHub Actions tests pull requests from forks. Before pushing a maintainer
+update, run these checks on a Mac with the updated tap installed.
+
+```sh
+brew style --cask noahhhi/tap/horndis
+brew audit --cask --strict --online noahhhi/tap/horndis
+brew fetch --cask noahhhi/tap/horndis
+```

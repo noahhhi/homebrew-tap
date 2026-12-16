@@ -1,10 +1,6 @@
-# brew tap-new uses this file to generate a PR test workflow for the new tap
 name: brew test-bot
 
 on:
-  push:
-    branches:
-      - main
   pull_request:
 
 permissions: {}
@@ -15,6 +11,7 @@ defaults:
 
 jobs:
   test-bot:
+    if: github.event.pull_request.head.repo.full_name != github.repository
     strategy:
       matrix:
         os: [ macos-26 ]
@@ -53,7 +50,7 @@ jobs:
 
       - run: brew test-bot --only-tap-syntax
       - name: Audit Cask
-        if: github.event_name == 'pull_request' && runner.os == 'macOS'
+        if: runner.os == 'macOS'
         run: |
           brew style --cask "$TAP_NAME/horndis"
           brew audit --cask --strict "$TAP_NAME/horndis"
