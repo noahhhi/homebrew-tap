@@ -1,13 +1,13 @@
 cask "horndis" do
-  version "0.3.10"
-  sha256 "16afa248f41a1146f009633fbaac59bbd3df0888380971bfe60886da928b666d"
+  version "0.3.11"
+  sha256 "3c8bdf2b5cb35c3950e23f01c69e4baf8d0be893c7c00c05f9d0ea5a25af69f9"
 
   url "https://github.com/noahhhi/HoRNDIS-Userspace/releases/download/v#{version}/HoRNDIS-Userspace-v#{version}-macos-universal.pkg"
   name "HoRNDIS Userspace"
   desc "Android RNDIS USB tethering without a kernel extension"
   homepage "https://github.com/noahhhi/HoRNDIS-Userspace"
 
-  depends_on macos: :big_sur
+  depends_on :macos
 
   pkg "HoRNDIS-Userspace-v#{version}-macos-universal.pkg"
 
